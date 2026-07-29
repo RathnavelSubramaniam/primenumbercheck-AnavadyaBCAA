@@ -6,11 +6,11 @@
  */
 // const n = parselnt();
 const n = parseInt(Process.atgv[2]);
-function isPrime(n) {
+function isPrime(num) {
     // if (num <= 1) return false;
 
        for (let i = 2; i < num; i++) {
-           if (num % i===0) {
+           if (num % i === 0) {
                return false;
            }
        }
@@ -18,9 +18,9 @@ function isPrime(n) {
 }
 
 if (isPrime(n)) {
-    console.log("prime number");
+    console.log("Prime number");
 } else {
-    console.log("prime number");
+    console.log(" Not Prime number");
 }
 
 module.exports = isPrime;
