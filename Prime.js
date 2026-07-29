@@ -20,7 +20,7 @@ function isPrime(num) {
 if (isPrime(n)) {
     console.log("Prime number");
 } else {
-    console.log(" Not Prime number");
+    console.log("Not Prime number");
 }
 
 module.exports = isPrime;
