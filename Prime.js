@@ -4,7 +4,6 @@
  * @param {number} n - The number to check.
  * @returns {boolean} True if the number is prime, false otherwise.
  */
-// const n = parselnt();
 const n = parseInt(Process.argv[2]);
 function isPrime(num) {
     // if (num <= 1) return false;
