@@ -5,7 +5,7 @@
  * @returns {boolean} True if the number is prime, false otherwise.
  */
 
-const n = parseInt(Process.argv[2]);
+const n = parseInt(process.argv[2]);
 function isPrime(num) {
     // if (num <= 1) return false;
 
